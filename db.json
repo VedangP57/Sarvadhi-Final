@@ -1,0 +1,141 @@
+{
+  "tasks": [
+    {
+      "id": "1",
+      "task": "Design Homepage",
+      "assignee": "Sarah Lee",
+      "dueDate": "2024-09-01",
+      "status": "In Progress",
+      "priority": "high"
+    },
+    {
+      "id": "2",
+      "task": "Develop API Endpoints",
+      "assignee": "David Chen",
+      "dueDate": "2024-09-03",
+      "status": "Pending",
+      "priority": "medium"
+    },
+    {
+      "id": "3",
+      "task": "Set Up Database",
+      "assignee": "John Doe",
+      "dueDate": "2024-09-05",
+      "status": "Completed",
+      "priority": "low"
+    },
+    {
+      "id": "4",
+      "task": "Create Landing Page",
+      "assignee": "Jane Smith",
+      "dueDate": "2024-09-07",
+      "status": "Completed",
+      "priority": "medium"
+    },
+    {
+      "id": "5",
+      "task": "Integrate Payment Gateway",
+      "assignee": "Mark Wilson",
+      "dueDate": "2024-09-09",
+      "status": "In Progress",
+      "priority": "high"
+    },
+    {
+      "id": "4f80",
+      "task": "njklnlk",
+      "assignee": "jane",
+      "status": "in-progress",
+      "priority": "medium",
+      "dueDate": "2025-08-02"
+    }
+  ],
+  "projects": [
+    {
+      "id": "1",
+      "projectName": "Website Redesign",
+      "description": "Revamp the existing website for modern UX.",
+      "task": "UI/UX Design"
+    },
+    {
+      "id": "2",
+      "projectName": "Mobile App Development",
+      "description": "Build a cross-platform shopping app.",
+      "task": "Frontend Development"
+    },
+    {
+      "id": "3",
+      "projectName": "CRM Migration",
+      "description": "Migrate legacy CRM to a new system.",
+      "task": "Database Migration"
+    },
+    {
+      "id": "4",
+      "projectName": "Analytics Dashboard",
+      "description": "Create a dashboard for real-time analytics.",
+      "task": "Data Visualization"
+    },
+    {
+      "id": "5",
+      "projectName": "Payment Gateway Upgrade",
+      "description": "Upgrade to support UPI and credit cards.",
+      "task": "Payment Module"
+    },
+    {
+      "id": "603c",
+      "projectName": "vedang",
+      "description": "fdasfsadfa",
+      "task": "dasfadfs"
+    }
+  ],
+  "employees": [
+    {
+      "id": "1",
+      "name": "Jack Smith",
+      "email": "jack@example.com",
+      "department": "Administration",
+      "role": "Admin"
+    },
+    {
+      "id": "2",
+      "name": "Jane Doe",
+      "email": "jane@example.com",
+      "department": "Design",
+      "role": "Designer"
+    },
+    {
+      "id": "3",
+      "name": "John Carter",
+      "email": "john@example.com",
+      "department": "Backend Development",
+      "role": "Developer"
+    },
+    {
+      "id": "4",
+      "name": "Emily Davis",
+      "email": "emily@example.com",
+      "department": "Marketing",
+      "role": "Marketing Manager"
+    },
+    {
+      "id": "5",
+      "name": "Michael Lee",
+      "email": "michael@example.com",
+      "department": "Quality Assurance",
+      "role": "QA Engineer"
+    },
+    {
+      "id": "e6f4",
+      "name": "vedang",
+      "email": "vedangpatel@gmail.com",
+      "department": "React",
+      "role": "developer"
+    },
+    {
+      "id": "9edc",
+      "name": "dipak ",
+      "email": "dipak@gmail.com",
+      "department": "computer",
+      "role": "react"
+    }
+  ]
+}
